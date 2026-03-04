@@ -1,0 +1,21 @@
+# PPO Project Dependencies
+
+# Core
+torch>=2.0.0
+numpy>=1.24.0
+gymnasium>=0.28.0
+
+# Visualization (optional)
+matplotlib>=3.7.0
+
+# Video recording (optional)
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.8
+
+# Other utilities
+tqdm>=4.65.0
+
+# For specific environments
+# gymnasium[box2d]  # For LunarLander, CarRacing, etc.
+# gymnasium[atari]  # For Atari games
+# gymnasium[accept-rom-license]  # Required for Atari
